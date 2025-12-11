@@ -1,8 +1,14 @@
 ## Моделирование системы массового обслуживания (СМО)
 
+### Зависимости
+
+- [Go 1.22+](https://go.dev/)
+- [Fyne GUI framework](https://fyne.io/)
+
 Сборка:
 ```
 cd ./aps-spbstu-go
+go mod tidy
 go build -o bin/aps-fyne ./cmd/aps-fyne
 ```
 
